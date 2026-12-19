@@ -1,0 +1,386 @@
+// Salt analysis (Principles of qualitative analysis) — ids sa1..sa65
+window.QB.push(...[
+// ===================== DRY TESTS =====================
+{id:'sa1',t:'Salt analysis',sub:'Dry tests',d:1,src:'New',k:'s',
+q:'A salt moistened with conc. HCl imparts an apple-green colour to the non-luminous flame. The cation present is',
+o:['Ca^{2+}','Ba^{2+}','K^{+}','Na^{+}'],a:1,
+w:['Ca^{2+} gives a brick-red flame.','Ba^{2+} gives the characteristic apple-green (yellowish-green) flame.','K^{+} gives a lilac (violet) flame.','Na^{+} gives a persistent golden-yellow flame.'],
+e:'Flame colours: Ca brick-red, Ba apple-green, Cu bluish-green, Na golden-yellow, K lilac. HCl converts the salt to the more volatile chloride.'},
+
+{id:'sa2',t:'Salt analysis',sub:'Dry tests',d:2,src:'New',k:'s',
+q:'A coloured salt gives a violet (amethyst) borax bead in the oxidising flame; the bead becomes colourless in the reducing flame. The cation is',
+o:['Cu^{2+}','Fe^{3+}','Mn^{2+}','Cr^{3+}'],a:2,
+w:['Cu bead: green (hot)/blue (cold) in oxidising flame; red opaque in reducing flame.','Fe bead: yellow-brown in oxidising flame; bottle-green in reducing flame.','Mn gives an amethyst (violet) bead in the oxidising flame and a colourless bead in the reducing flame.','Cr bead is green in both flames.'],
+e:'Borax bead for Mn: violet/amethyst (hot and cold) in the oxidising flame; colourless in the reducing flame, where manganese is reduced to the Mn(II) state.'},
+
+{id:'sa3',t:'Salt analysis',sub:'Dry tests',d:2,src:'New',k:'s',
+q:'In the borax bead test of a copper salt, the bead is blue (cold) in the oxidising flame and red-opaque in the reducing flame. The species responsible for the blue and red colours respectively are',
+o:['Cu(BO2)2 and Cu','CuBO2 and Cu(BO2)2','CuO and Cu2O','Cu(BO2)2 and CuO'],a:0,
+w:['Cu(BO2)2 (cupric metaborate) is blue; in the reducing flame it is reduced via colourless CuBO2 to red metallic Cu.','CuBO2 is colourless, not blue.','The bead contains metaborates, not free oxides; Cu2O is not the accepted answer.','CuO is black and is not the blue species; in the reducing flame Cu(II) is reduced, not left as CuO.'],
+e:'Na2B4O7 → 2NaBO2 + B2O3; CuO + B2O3 → Cu(BO2)2 (blue). Reducing flame: Cu(BO2)2 → CuBO2 (colourless) → Cu (red, opaque).'},
+
+{id:'sa4',t:'Salt analysis',sub:'Dry tests',d:1,src:'New',k:'s',
+q:'A white residue left on charcoal, moistened with cobalt nitrate solution and heated again, turns green (Rinmann’s green). The cation present is',
+o:['Al^{3+}','Mg^{2+}','Zn^{2+}','Ca^{2+}'],a:2,
+w:['Al^{3+} gives a blue mass (CoAl2O4, Thenard’s blue).','Mg^{2+} gives a pink mass (MgO·CoO).','ZnO combines with CoO to give green ZnO·CoO (CoZnO2), Rinmann’s green.','Ca^{2+} gives no characteristic colour in this test.'],
+e:'Cobalt nitrate test: 2Co(NO3)2 → 2CoO + 4NO2 + O2; CoO + ZnO → CoZnO2 (green).'},
+
+{id:'sa5',t:'Salt analysis',sub:'Dry tests',d:2,src:'New',k:'m',
+q:'Select the correct statement(s) about dry tests.',
+o:['An iron salt gives a bottle-green borax bead in the reducing flame','Copper(II) salts impart a brick-red colour to the flame','Mg^{2+} gives a pink mass in the cobalt nitrate test','Zinc salts impart no characteristic colour to the flame'],a:[0,2,3],
+w:['Fe(III) is reduced to Fe(II) metaborate, which is bottle-green.','Cu^{2+} gives a bluish-green flame; brick-red is Ca^{2+}.','MgO·CoO is pale pink.','Zn^{2+} shows no flame colour; it is detected by Rinmann’s green.'],
+e:'Borax bead (Fe): yellow-brown oxidising, bottle-green reducing. Cobalt nitrate: Al blue, Zn green, Mg pink.'},
+
+{id:'sa6',t:'Salt analysis',sub:'Dry tests',d:2,src:'New',k:'i',
+q:'How many of the following cations give a coloured borax bead in the oxidising flame? Cu^{2+}, Fe^{3+}, Cr^{3+}, Mn^{2+}, Al^{3+}, Zn^{2+}, Mg^{2+}, Ba^{2+}, Pb^{2+}',a:4,
+e:'Only transition-metal ions with partly filled d-orbitals give coloured metaborates: Cu (blue/green), Fe (yellow-brown), Cr (green), Mn (violet) = 4. Al, Zn, Mg, Ba, Pb give colourless beads.'},
+
+// ===================== GROUP SEPARATION =====================
+{id:'sa7',t:'Salt analysis',sub:'Group separation',d:1,src:'New',k:'s',
+q:'The group reagent for Group III cations (Fe^{3+}, Al^{3+}, Cr^{3+}) is',
+o:['dil. HCl','H2S gas in presence of NH4OH','NH4OH in presence of NH4Cl','(NH4)2CO3 in presence of NH4OH'],a:2,
+w:['dil. HCl is the Group I reagent.','Ammoniacal H2S is the Group IV reagent.','NH4Cl + NH4OH gives a low, buffered [OH^{-}] that precipitates only Fe, Al, Cr hydroxides.','This is the Group V reagent.'],
+e:'Group III cations are precipitated as hydroxides by NH4OH in presence of NH4Cl.'},
+
+{id:'sa8',t:'Salt analysis',sub:'Group separation',d:2,src:'New',k:'s',
+q:'H2S is passed through an acidified (dil. HCl) solution for precipitating Group II sulphides because',
+o:['H^{+} from HCl increases the ionisation of H2S, giving more S^{2-}','H^{+} (common ion) suppresses ionisation of H2S, so [S^{2-}] becomes so low that only sulphides of very low K_{sp} precipitate','HCl oxidises Group IV cations so they cannot form sulphides','Cl^{-} forms soluble chloro-complexes with all Group IV cations'],a:1,
+w:['A common ion suppresses, not increases, ionisation of H2S.','Ionic product exceeds K_{sp} only for CuS, PbS, HgS, Bi2S3 (very low K_{sp}); ZnS, MnS stay in solution.','HCl is not an oxidising agent here.','Zn^{2+}, Mn^{2+} stay dissolved because [S^{2-}] is too low, not because of chloro-complexes.'],
+e:'H2S ⇌ 2H^{+} + S^{2-}; [S^{2-}] = K_{a1}K_{a2}[H2S]/[H^{+}]^{2}. High [H^{+}] keeps [S^{2-}] tiny, so only the Group II sulphides of very low K_{sp} (CuS, PbS, HgS, Bi2S3) precipitate.'},
+
+{id:'sa9',t:'Salt analysis',sub:'Group separation',d:2,src:'New',k:'s',
+q:'NH4Cl is added before NH4OH in Group III because',
+o:['it increases [OH^{-}] so that hydroxides precipitate completely','NH4^{+} suppresses ionisation of NH4OH, keeping [OH^{-}] just high enough for Fe(OH)3, Al(OH)3, Cr(OH)3 but too low for Zn, Mn, Mg hydroxides','it reduces Fe^{3+} to Fe^{2+}','it converts Al(OH)3 into a soluble ammine complex'],a:1,
+w:['A common ion lowers [OH^{-}], it does not raise it.','Group III hydroxides have very low K_{sp}; Zn(OH)2, Mn(OH)2, Mg(OH)2 need higher [OH^{-}].','NH4Cl is not a reducing agent for Fe^{3+}.','Al^{3+} does not form an ammine complex; Al(OH)3 precipitates.'],
+e:'NH4OH ⇌ NH4^{+} + OH^{-}; added NH4^{+} lowers [OH^{-}] (buffer). Ionic product exceeds K_{sp} only for the M(OH)3 of Group III.'},
+
+{id:'sa10',t:'Salt analysis',sub:'Group separation',d:3,src:'New',k:'m',
+q:'Choose the correct statement(s) about the systematic separation of cations.',
+o:['In Group IV, NH4OH removes H^{+} formed by H2S, increasing [S^{2-}] enough to precipitate ZnS and MnS','Before Group III, the filtrate of Group II is boiled to expel H2S and then a few drops of conc. HNO3 are added','Fe^{2+} is oxidised to Fe^{3+} before Group III because Fe(OH)2 has a much lower K_{sp} than Fe(OH)3','If H2S is not expelled, ZnS and MnS may precipitate along with Group III hydroxides'],a:[0,1,3],
+w:['OH^{-} neutralises H^{+}, shifting H2S ionisation forward; [S^{2-}] rises.','Boiling removes H2S; HNO3 oxidises Fe^{2+} (formed by H2S) to Fe^{3+}.','Reverse: Fe(OH)2 has a much higher K_{sp}, so it precipitates incompletely.','NH4OH + residual H2S = Group IV reagent, so Zn, Mn would come down in Group III.'],
+e:'Group II needs low [S^{2-}] (acid); Group IV needs high [S^{2-}] (ammoniacal). H2S must be expelled and Fe^{2+} oxidised before Group III.'},
+
+{id:'sa11',t:'Salt analysis',sub:'Group separation',d:3,src:'New',k:'s',
+q:'A solution contains only Fe^{3+} as cation. When H2S is passed through it in dil. HCl, no Group II sulphide forms but a milky white turbidity appears. The turbidity is due to',
+o:['FeS','Fe2S3','colloidal sulphur','Fe(OH)3'],a:2,
+w:['FeS dissolves in dil. HCl; it cannot precipitate in acid.','Fe2S3 does not form in acidic solution.','2Fe^{3+} + H2S → 2Fe^{2+} + S + 2H^{+}; finely divided S is milky.','Fe(OH)3 cannot precipitate in acidic solution.'],
+e:'H2S reduces Fe^{3+} to Fe^{2+} and is oxidised to colloidal S. This is why HNO3 is needed later to re-oxidise Fe^{2+} before Group III.'},
+
+{id:'sa12',t:'Salt analysis',sub:'Group separation',d:3,src:'New',k:'i',
+q:'A solution 0.01 M in Zn^{2+} is saturated with H2S ([H2S] = 0.10 M). K_{sp}(ZnS) = 1.0×10^{-22}; for H2S, K_{a1}K_{a2} = 1.0×10^{-21}. What is the minimum [H^{+}] (in mmol L^{-1}) needed to prevent precipitation of ZnS?',a:100,
+e:'[S^{2-}]max = K_{sp}/[Zn^{2+}] = 1.0×10^{-20} M. [H^{+}]^{2} = K_{a1}K_{a2}[H2S]/[S^{2-}] = (10^{-21}×0.1)/10^{-20} = 10^{-2}, so [H^{+}] = 0.1 M = 100 mmol L^{-1}. Hence Zn^{2+} is not a Group II cation in ~0.3 M HCl.'},
+
+{id:'sa13',t:'Salt analysis',sub:'Group separation',d:3,src:'New',k:'i',
+q:'A solution contains 0.01 M Mg^{2+} and 0.20 M NH3. Take K_{sp}[Mg(OH)2] = 1.0×10^{-12} and K_{b}(NH3) = 1.0×10^{-5}. What minimum concentration of NH4^{+} (in mmol L^{-1}) must be present to prevent precipitation of Mg(OH)2?',a:200,
+e:'[OH^{-}]max = √(10^{-12}/0.01) = 1.0×10^{-5} M. [NH4^{+}] = K_{b}[NH3]/[OH^{-}] = (10^{-5}×0.20)/10^{-5} = 0.20 M = 200 mmol L^{-1}. This is why NH4Cl keeps Mg^{2+} out of Group III.'},
+
+{id:'sa14',t:'Salt analysis',sub:'Group separation',d:2,src:'New',k:'m',
+q:'Which cation(s) are NOT precipitated by H2S in dil. HCl but ARE precipitated as sulphides by H2S in ammoniacal medium?',
+o:['Zn^{2+}','Mn^{2+}','Bi^{3+}','Mg^{2+}'],a:[0,1],
+w:['ZnS (white) has moderate K_{sp}; needs high [S^{2-}] of ammoniacal medium.','MnS (buff) has relatively high K_{sp}; precipitates only in Group IV.','Bi2S3 has extremely low K_{sp}; it precipitates already in acid (Group II).','Mg^{2+} gives no sulphide; MgS hydrolyses. Mg is Group VI.'],
+e:'Group IV (ZnS, MnS) needs ammoniacal H2S; Group II sulphides (CuS, PbS, HgS, Bi2S3) precipitate even in acid.'},
+
+{id:'sa15',t:'Salt analysis',sub:'Group separation',d:2,src:'New',k:'i',
+q:'Each of the following cations is taken separately in dilute solution acidified with dil. HCl, and H2S is passed. How many give a sulphide precipitate? Hg^{2+}, Pb^{2+}, Cu^{2+}, Bi^{3+}, Fe^{3+}, Cr^{3+}, Al^{3+}, Zn^{2+}, Mn^{2+}, Ca^{2+}, Ba^{2+}, Mg^{2+}',a:4,
+e:'Group II: HgS (black), PbS (black), CuS (black), Bi2S3 (dark brown) = 4. Fe^{3+} only gives colloidal S (reduced to Fe^{2+}); the rest need ammoniacal medium or give no sulphide.'},
+
+// ===================== GROUP I & II =====================
+{id:'sa16',t:'Salt analysis',sub:'Group I & II',d:1,src:'New',k:'s',
+q:'The Group I precipitate is boiled with water and filtered hot. The filtrate gives a yellow precipitate with K2CrO4. The yellow precipitate is',
+o:['Ag2CrO4','PbCrO4','BaCrO4','PbI2'],a:1,
+w:['Ag2CrO4 is brick-red, and AgCl does not dissolve in hot water.','PbCl2 dissolves in hot water; Pb^{2+} + CrO4^{2-} → PbCrO4 (yellow).','Ba^{2+} is not a Group I cation.','PbI2 needs KI, not K2CrO4.'],
+e:'PbCl2 is appreciably soluble in hot water, unlike AgCl and Hg2Cl2; the hot extract confirms Pb^{2+} as yellow PbCrO4.'},
+
+{id:'sa17',t:'Salt analysis',sub:'Group I & II',d:2,src:'New',k:'s',
+q:'The residue left after hot-water treatment of the Group I precipitate turns black on adding aqueous NH3. The black colour is due to',
+o:['HgO + Hg','Hg(NH2)Cl + Hg','Hg2O','[Hg(NH3)4]Cl2'],a:1,
+w:['No HgO forms with NH3 from the chloride.','Hg2Cl2 + 2NH3 → Hg(NH2)Cl (white) + Hg (black) + NH4Cl; finely divided Hg looks black.','Hg2O forms with NaOH, not NH3, and is not the accepted product here.','Hg2Cl2 does not dissolve to form an ammine complex.'],
+e:'Hg2^{2+} disproportionates: Hg(I) → Hg(II) in white Hg(NH2)Cl + Hg(0), black. AgCl instead dissolves as [Ag(NH3)2]^{+}.'},
+
+{id:'sa18',t:'Salt analysis',sub:'Group I & II',d:2,src:'New',k:'m',
+q:'Correct statement(s) about AgCl obtained in Group I:',
+o:['It dissolves in dilute aqueous NH3 forming [Ag(NH3)2]^{+}','The ammoniacal solution, on acidification with dil. HNO3, gives back a white precipitate','It dissolves readily in hot water','It dissolves in KCN solution forming [Ag(CN)2]^{-}'],a:[0,1,3],
+w:['AgCl + 2NH3 → [Ag(NH3)2]Cl (soluble).','HNO3 destroys the ammine complex; AgCl reprecipitates (confirms Ag^{+}).','Only PbCl2 is soluble in hot water.','AgCl + 2CN^{-} → [Ag(CN)2]^{-} + Cl^{-}; cyanide complex is very stable.'],
+e:'Ag^{+} is confirmed by solubility of AgCl in NH3 and its reprecipitation by HNO3.'},
+
+{id:'sa19',t:'Salt analysis',sub:'Group I & II',d:2,src:'New',k:'s',
+q:'The black Group IIA sulphide precipitate is heated with 50% HNO3. A black residue remains undissolved. It is',
+o:['PbS','CuS','HgS','Bi2S3'],a:2,
+w:['PbS dissolves in hot dil. HNO3 (some may turn to white PbSO4).','CuS dissolves in hot HNO3 giving Cu^{2+}.','HgS is insoluble in 50% HNO3; it dissolves only in aqua regia.','Bi2S3 dissolves in hot HNO3 giving Bi^{3+}.'],
+e:'HgS is extremely insoluble and resists 50% HNO3; it is taken into solution with aqua regia.'},
+
+{id:'sa20',t:'Salt analysis',sub:'Group I & II',d:2,src:'New',k:'s',
+q:'The black residue of Group IIA is dissolved in aqua regia and the solution is treated with SnCl2 solution. A white precipitate forms that turns grey-black with more SnCl2. The white and grey-black substances are',
+o:['HgCl2 and HgS','Hg2Cl2 and Hg','SnO2 and Sn','Hg2Cl2 and HgO'],a:1,
+w:['HgCl2 is soluble, not a white precipitate; HgS is not formed by SnCl2.','2HgCl2 + SnCl2 → Hg2Cl2 (white) + SnCl4; Hg2Cl2 + SnCl2 → 2Hg (grey-black) + SnCl4.','SnCl2 is the reductant; it is oxidised to SnCl4, not reduced to Sn.','SnCl2 is a reducing agent; it cannot give HgO.'],
+e:'SnCl2 reduces Hg(II) stepwise: Hg(II) → Hg(I) (white Hg2Cl2) → Hg(0) (grey-black). This confirms Hg^{2+}.'},
+
+{id:'sa21',t:'Salt analysis',sub:'Group I & II',d:3,src:'New',k:'s',
+q:'After removing Pb^{2+} as PbSO4 from the HNO3 extract of Group IIA, excess NH4OH gives a white precipitate and a deep-blue solution. The white precipitate, treated with freshly prepared sodium stannite (Na2SnO2), turns black. The black precipitate is',
+o:['Bi2S3','metallic Bi','BiOCl','Bi2O3'],a:1,
+w:['No sulphide is present at this stage.','2Bi(OH)3 + 3Na2SnO2 → 2Bi (black) + 3Na2SnO3 + 3H2O.','BiOCl is white; it forms when Bi^{3+} solution is diluted with water.','Bi2O3 is yellow and is not formed by stannite reduction.'],
+e:'NH4OH separates Bi^{3+} (white Bi(OH)3) from Cu^{2+} (deep-blue [Cu(NH3)4]^{2+}). Stannite reduces Bi(III) to black Bi metal.'},
+
+{id:'sa22',t:'Salt analysis',sub:'Group I & II',d:2,src:'New',k:'s',
+q:'The deep-blue ammoniacal solution in Group IIA is acidified with acetic acid and K4[Fe(CN)6] is added. A chocolate-brown precipitate forms. It is',
+o:['Cu2[Fe(CN)6]','Fe4[Fe(CN)6]3','Cu3[Fe(CN)6]2','K2Cu[Fe(CN)6]'],a:0,
+w:['2Cu^{2+} + [Fe(CN)6]^{4-} → Cu2[Fe(CN)6], chocolate brown.','Prussian blue forms from Fe^{3+}, not Cu^{2+}.','Cu3[Fe(CN)6]2 would need ferricyanide, not ferrocyanide.','The accepted product is cupric ferrocyanide Cu2[Fe(CN)6].'],
+e:'Confirmatory test for Cu^{2+}: chocolate-brown Cu2[Fe(CN)6] with potassium ferrocyanide in acetic acid.'},
+
+{id:'sa23',t:'Salt analysis',sub:'Group I & II',d:3,src:'New',k:'m',
+q:'Correct observation(s) when KI solution is added to solutions of the cations:',
+o:['Hg^{2+}: scarlet precipitate that dissolves in excess KI to give a colourless solution','Cu^{2+}: white precipitate in a brown solution','Pb^{2+}: yellow precipitate, soluble in hot water and reappearing as golden spangles on cooling','Bi^{3+}: black precipitate insoluble in excess KI'],a:[0,1,2],
+w:['HgI2 (scarlet) + 2I^{-} → [HgI4]^{2-} (colourless).','2Cu^{2+} + 4I^{-} → 2CuI (white) + I2 (brown in I^{-}).','PbI2 is much more soluble hot; it recrystallises as golden spangles.','BiI3 (black) dissolves in excess KI as orange [BiI4]^{-}.'],
+e:'With KI: HgI2 red → colourless [HgI4]^{2-}; CuI white + I2; PbI2 yellow; BiI3 black → orange [BiI4]^{-}.'},
+
+{id:'sa24',t:'Salt analysis',sub:'Group I & II',d:3,src:'New',k:'s',
+q:'The deep-blue solution of [Cu(NH3)4]^{2+} is decolourised by KCN solution. The colourless copper species formed is',
+o:['[Cu(CN)4]^{2-}','[Cu(CN)4]^{3-}','[Cu(CN)6]^{4-}','Cu(CN)2'],a:1,
+w:['A Cu(II) (d^{9}) complex would be coloured; CN^{-} reduces Cu(II) to Cu(I).','Cu(I) is d^{10}: no d–d transition, hence colourless.','This is not the complex formed with copper.','Cu(CN)2 is unstable and yellow; it decomposes to CuCN + (CN)2.'],
+e:'2Cu^{2+} + 4CN^{-} → 2CuCN + (CN)2; CuCN + 3CN^{-} → [Cu(CN)4]^{3-}. The very stable Cu(I) cyanide complex gives no CuS with H2S.'},
+
+{id:'sa25',t:'Salt analysis',sub:'Group I & II',d:2,src:'New',k:'i',
+q:'Aqueous NH3 is added dropwise and then in excess to separate solutions of the following. In how many cases does the precipitate first formed dissolve in excess NH3? Ag^{+}, Cu^{2+}, Zn^{2+}, Pb^{2+}, Bi^{3+}, Fe^{3+}, Al^{3+}, Hg^{2+}, Mn^{2+}, Mg^{2+}',a:3,
+e:'Ag^{+} (brown Ag2O → [Ag(NH3)2]^{+}), Cu^{2+} (pale blue basic salt → deep-blue [Cu(NH3)4]^{2+}), Zn^{2+} (white → [Zn(NH3)4]^{2+}) = 3. Pb, Bi, Fe, Al, Mn, Mg hydroxides and Hg(NH2)X stay undissolved.'},
+
+{id:'sa26',t:'Salt analysis',sub:'Group I & II',d:3,src:'New',k:'s',
+q:'Match each cation (Column I, with reagent added in excess) with the observation (Column II).\nColumn I: (A) Ag^{+} + KCN  (B) Hg^{2+} + KI  (C) Bi^{3+} + KI  (D) Cu^{2+} + NH3\nColumn II: (p) black ppt, dissolves in excess giving an orange solution  (q) white ppt, dissolves in excess giving a colourless solution  (r) pale-blue ppt, dissolves in excess giving a deep-blue solution  (s) scarlet ppt, dissolves in excess giving a colourless solution',
+o:['A-q, B-s, C-p, D-r','A-q, B-p, C-s, D-r','A-s, B-q, C-p, D-r','A-r, B-s, C-p, D-q'],a:0,
+w:['AgCN → [Ag(CN)2]^{-}; HgI2 → [HgI4]^{2-}; BiI3 → [BiI4]^{-}; basic salt → [Cu(NH3)4]^{2+}.','HgI2 is scarlet, not black; BiI3 is black, not scarlet.','AgCN is white, not scarlet; HgI2 is scarlet, not white.','Cu^{2+} with NH3 gives deep blue; AgCN is white, not pale blue.'],
+e:'Ag^{+}/CN^{-}: white AgCN → colourless [Ag(CN)2]^{-}. Hg^{2+}/I^{-}: scarlet HgI2 → [HgI4]^{2-}. Bi^{3+}/I^{-}: black BiI3 → orange [BiI4]^{-}. Cu^{2+}/NH3: → deep-blue [Cu(NH3)4]^{2+}.'},
+
+// ===================== GROUP III & IV =====================
+{id:'sa27',t:'Salt analysis',sub:'Group III & IV',d:1,src:'New',k:'s',
+q:'The colours of Fe(OH)3, Al(OH)3 and Cr(OH)3 precipitated in Group III are respectively',
+o:['reddish-brown, white gelatinous, green','green, white, reddish-brown','reddish-brown, green, white','white, reddish-brown, green'],a:0,
+w:['Fe(OH)3 reddish-brown; Al(OH)3 white gelatinous; Cr(OH)3 (greyish) green.','Fe(OH)3 is not green and Cr(OH)3 is not reddish-brown.','Al(OH)3 is white, Cr(OH)3 is green — swapped.','Fe(OH)3 is not white.'],
+e:'Group III: Fe(OH)3 reddish-brown, Al(OH)3 white gelatinous, Cr(OH)3 green.'},
+
+{id:'sa28',t:'Salt analysis',sub:'Group III & IV',d:2,src:'New',k:'s',
+q:'A Group III precipitate containing Fe(OH)3, Al(OH)3 and Cr(OH)3 is boiled with NaOH and H2O2 and filtered. The filtrate contains',
+o:['NaAlO2 (Na[Al(OH)4]) and Na2CrO4','Fe(OH)3 and Na2CrO4','NaAlO2 and NaCrO2 only','Na2CrO4 and Na2FeO4'],a:0,
+w:['Al(OH)3 dissolves as aluminate (colourless); Cr(OH)3 is oxidised to yellow chromate.','Fe(OH)3 is the residue, not in the filtrate.','H2O2 oxidises chromite (Cr(III)) to chromate (Cr(VI)).','Fe(OH)3 is not amphoteric and is not oxidised to ferrate here.'],
+e:'2Cr(OH)3 + 3H2O2 + 4NaOH → 2Na2CrO4 + 8H2O; Al(OH)3 + NaOH → Na[Al(OH)4]. Fe(OH)3 stays as brown residue.'},
+
+{id:'sa29',t:'Salt analysis',sub:'Group III & IV',d:3,src:'New',k:'m',
+q:'For the separation in which the Group III precipitate (Fe, Al, Cr hydroxides) is treated with NaOH + H2O2, which statement(s) are correct?',
+o:['Filtrate acidified with acetic acid gives a yellow precipitate with lead acetate if Cr is present','Filtrate acidified with dil. H2SO4, shaken with H2O2 and amyl alcohol gives a blue organic layer if Cr is present','Adding more NaOH to the filtrate precipitates Al(OH)3','The residue dissolved in dil. HCl gives a blood-red colour with KSCN'],a:[0,1,3],
+w:['CrO4^{2-} + Pb^{2+} → PbCrO4 (yellow).','Cr2O7^{2-} + H2O2 → CrO5 (blue), extracted into amyl alcohol.','Excess NaOH keeps Al as aluminate; Al(OH)3 reprecipitates on heating with solid NH4Cl.','Fe(OH)3 residue → Fe^{3+}; with SCN^{-} gives blood-red [Fe(SCN)(H2O)5]^{2+}.'],
+e:'Cr: yellow PbCrO4 or blue CrO5. Al: NH4Cl lowers [OH^{-}] and reprecipitates white Al(OH)3. Fe: residue, blood-red with KSCN or Prussian blue.'},
+
+{id:'sa30',t:'Salt analysis',sub:'Group III & IV',d:3,src:'New',k:'m',
+q:'A Group IV precipitate containing ZnS and MnS is dissolved in dil. HCl, H2S is boiled off and excess NaOH is added. Correct statement(s):',
+o:['A white precipitate forms that turns brown on standing in air','Zinc remains in solution as [Zn(OH)4]^{2-}','The brown precipitate dissolves in excess NaOH','The brown residue fused with Na2CO3 and KNO3 gives a green mass'],a:[0,1,3],
+w:['Mn(OH)2 (white) is oxidised by air to brown MnO(OH)2.','Zn(OH)2 is amphoteric and dissolves as zincate.','MnO(OH)2 is not amphoteric; it remains as residue.','Fusion oxidises Mn to green manganate, MnO4^{2-}.'],
+e:'NaOH separates Zn (zincate, in filtrate; confirmed as white ZnS with H2S) from Mn (brown MnO(OH)2 residue).'},
+
+{id:'sa31',t:'Salt analysis',sub:'Group III & IV',d:3,src:'New',k:'s',
+q:'Mn^{2+} is confirmed by boiling with PbO2 and conc. HNO3, when the supernatant turns purple. HCl must be absent in this test because',
+o:['HCl is too weak an acid to dissolve PbO2','Cl^{-} reduces the MnO4^{-} formed (being oxidised to Cl2), so the purple colour does not persist','Cl^{-} forms a stable colourless chloro-complex with Mn^{7+}','HCl precipitates Mn^{2+} as MnCl2'],a:1,
+w:['HCl is a strong acid; acid strength is not the issue.','2MnO4^{-} + 10Cl^{-} + 16H^{+} → 2Mn^{2+} + 5Cl2 + 8H2O destroys the colour.','No such complex; the problem is redox.','MnCl2 is soluble.'],
+e:'2Mn^{2+} + 5PbO2 + 4H^{+} → 2MnO4^{-} (purple) + 5Pb^{2+} + 2H2O. Chloride would reduce permanganate, so HNO3 is used.'},
+
+{id:'sa32',t:'Salt analysis',sub:'Group III & IV',d:2,src:'New',k:'i',
+q:'NaOH solution is added dropwise and then in excess to separate solutions of: Pb^{2+}, Zn^{2+}, Al^{3+}, Cr^{3+}, Cu^{2+}, Fe^{3+}, Mn^{2+}, Mg^{2+}, Bi^{3+}, Ag^{+}. In how many cases does the precipitate dissolve in excess NaOH?',a:4,
+e:'Amphoteric hydroxides dissolve: Pb(OH)2 → plumbite, Zn(OH)2 → zincate, Al(OH)3 → aluminate, Cr(OH)3 → green chromite = 4. Cu(OH)2, Fe(OH)3, Mn(OH)2, Mg(OH)2, Bi(OH)3, Ag2O do not.'},
+
+{id:'sa33',t:'Salt analysis',sub:'Group III & IV',d:2,src:'New',k:'m',
+q:'Correct statement(s) about Zn^{2+} in salt analysis:',
+o:['With NaOH it gives a white precipitate soluble in excess','ZnS is precipitated in Group II when 0.3 M HCl is present','With NH4OH it gives a white precipitate soluble in excess','ZnS dissolves in dil. HCl'],a:[0,2,3],
+w:['Zn(OH)2 + 2OH^{-} → [Zn(OH)4]^{2-}.','ZnS has too high a K_{sp} to precipitate in 0.3 M HCl; it is Group IV.','Zn(OH)2 + 4NH3 → [Zn(NH3)4]^{2+} + 2OH^{-}.','Being soluble in dil. HCl is exactly why it is not a Group II sulphide.'],
+e:'Zn^{2+}: white ZnS in ammoniacal H2S; Zn(OH)2 soluble in both excess NaOH and excess NH3.'},
+
+{id:'sa34',t:'Salt analysis',sub:'Group III & IV',d:3,src:'New',k:'s',
+q:'A solution contains Al^{3+} and Zn^{2+}. The reagent that separates them, leaving one as a precipitate and the other in solution, is',
+o:['excess NaOH','excess NH4OH (with NH4Cl)','NaOH + H2O2','dil. HCl'],a:1,
+w:['Both Al(OH)3 and Zn(OH)2 are amphoteric; both dissolve.','Al(OH)3 precipitates; Zn stays in solution as [Zn(NH3)4]^{2+}.','Both remain in solution (aluminate and zincate).','Neither precipitates with dil. HCl.'],
+e:'Al^{3+} forms no ammine complex; Zn^{2+} does. This is also why Zn is not precipitated in Group III.'},
+
+{id:'sa35',t:'Salt analysis',sub:'Group III & IV',d:2,src:'New',k:'s',
+q:'In the “lake test” for Al^{3+}, a little blue litmus is added to the solution followed by NH4OH. The observation is',
+o:['a red colour in solution','a blue precipitate (lake) floating in a colourless solution','a blue colour of the whole solution with no precipitate','a white precipitate with a red solution'],a:1,
+w:['Litmus does not turn red in ammoniacal solution.','Gelatinous Al(OH)3 adsorbs the blue dye, giving a blue lake; the liquid becomes colourless.','The dye is removed from solution by adsorption, not left in it.','The ppt is coloured by adsorbed dye; the solution is colourless.'],
+e:'Al(OH)3 has a large surface and adsorbs litmus: blue lake floating in a colourless solution.'},
+
+// ===================== GROUP V & VI =====================
+{id:'sa36',t:'Salt analysis',sub:'Group V & VI',d:2,src:'New',k:'s',
+q:'In Group V, (NH4)2CO3 is added in presence of NH4Cl and NH4OH. Mg^{2+} is not precipitated as carbonate because',
+o:['MgCO3 is highly soluble in water','NH4^{+} lowers [CO3^{2-}] (by forming HCO3^{-}) and [OH^{-}], so the ionic product of MgCO3 stays below its K_{sp}','Mg^{2+} forms a stable ammine complex','Mg^{2+} has already been removed in Group III'],a:1,
+w:['MgCO3 is only sparingly soluble; it would precipitate without NH4Cl.','Buffered ammonium medium keeps [CO3^{2-}] low; only the less soluble Ca, Ba carbonates precipitate.','Mg^{2+} does not form a stable ammine complex in water.','NH4Cl prevents Mg(OH)2 precipitation in Group III.'],
+e:'Ca^{2+} and Ba^{2+} carbonates have lower K_{sp} than MgCO3; with NH4^{+} present, only they precipitate. Mg^{2+} reaches Group VI.'},
+
+{id:'sa37',t:'Salt analysis',sub:'Group V & VI',d:1,src:'New',k:'s',
+q:'The Group V precipitate is dissolved in acetic acid and K2CrO4 is added. A yellow precipitate confirms Ba^{2+}. The precipitate is',
+o:['BaCr2O7','BaCrO4','BaSO4','Ba(CH3COO)2'],a:1,
+w:['BaCr2O7 is soluble; the ppt is chromate.','Ba^{2+} + CrO4^{2-} → BaCrO4 (yellow).','BaSO4 is white and needs SO4^{2-}.','Barium acetate is soluble.'],
+e:'BaCrO4 (yellow) is insoluble in acetic acid; CaCrO4 does not precipitate.'},
+
+{id:'sa38',t:'Salt analysis',sub:'Group V & VI',d:2,src:'New',k:'s',
+q:'After removing Ba^{2+}, the solution gives with ammonium oxalate a white precipitate that is insoluble in acetic acid but soluble in dil. HCl. The precipitate is',
+o:['BaC2O4','CaC2O4','MgC2O4','CaCO3'],a:1,
+w:['Ba^{2+} was already removed as BaCrO4.','Ca^{2+} + C2O4^{2-} → CaC2O4; insoluble in weak acetic acid, dissolves in strong HCl.','Mg^{2+} oxalate does not precipitate under these conditions.','CaCO3 would dissolve in acetic acid with effervescence.'],
+e:'Ca^{2+} is confirmed as white calcium oxalate (and brick-red flame).'},
+
+{id:'sa39',t:'Salt analysis',sub:'Group V & VI',d:1,src:'New',k:'s',
+q:'Mg^{2+} in Group VI is confirmed by adding Na2HPO4 in presence of NH4Cl and NH4OH. The white crystalline precipitate is',
+o:['Mg3(PO4)2','Mg(NH4)PO4','MgHPO4','Mg(OH)2'],a:1,
+w:['The accepted precipitate contains NH4^{+}.','Mg^{2+} + NH4^{+} + HPO4^{2-} + NH3 → Mg(NH4)PO4 (·6H2O), white crystalline.','MgHPO4 is not the product in ammoniacal medium.','NH4Cl prevents Mg(OH)2 formation.'],
+e:'Magnesium ammonium phosphate (white crystalline; scratching the test-tube helps).'},
+
+{id:'sa40',t:'Salt analysis',sub:'Group V & VI',d:3,src:'New',k:'s',
+q:'In testing for Ba^{2+} with K2CrO4, the Group V precipitate is dissolved in acetic acid rather than in dil. HCl because',
+o:['HCl would oxidise CrO4^{2-}','in strong acid CrO4^{2-} is largely converted to Cr2O7^{2-}, so [CrO4^{2-}] becomes too low even for BaCrO4','BaCl2 formed would be insoluble','acetic acid reduces chromate to Cr^{3+}'],a:1,
+w:['Cl^{-} is not oxidised by chromate under these conditions; that is not the reason.','2CrO4^{2-} + 2H^{+} ⇌ Cr2O7^{2-} + H2O; acetate buffer keeps [CrO4^{2-}] enough for BaCrO4 only.','BaCl2 is soluble.','Acetic acid is not a reducing agent for chromate.'],
+e:'Acetic acid gives a moderate [CrO4^{2-}]: enough to exceed K_{sp} of BaCrO4 but not of CaCrO4, separating Ba from Ca.'},
+
+{id:'sa41',t:'Salt analysis',sub:'Group V & VI',d:2,src:'New',k:'m',
+q:'Choose the correct statement(s).',
+o:['BaSO4 is insoluble even in conc. HCl','Group V carbonates dissolve in hot dil. acetic acid','Mg(OH)2 dissolves in excess NaOH','Mg(OH)2 dissolves in concentrated NH4Cl solution'],a:[0,1,3],
+w:['BaSO4 has very low K_{sp} and SO4^{2-} is a weak base.','CaCO3 and BaCO3 dissolve with evolution of CO2.','Mg(OH)2 is basic, not amphoteric.','Mg(OH)2 + 2NH4^{+} → Mg^{2+} + 2NH3 + 2H2O.'],
+e:'Mg(OH)2 is soluble in ammonium salts — the basis of keeping Mg^{2+} in solution until Group VI.'},
+
+// ===================== ANIONS =====================
+{id:'sa42',t:'Salt analysis',sub:'Anions',d:1,src:'New',k:'s',
+q:'A chloride heated with solid K2Cr2O7 and conc. H2SO4 gives orange-red vapours. The vapours are of',
+o:['CrO2Cl2','CrCl3','Cl2','CrO3'],a:0,
+w:['Chromyl chloride, a volatile orange-red liquid/vapour.','CrCl3 is non-volatile and violet.','Cl2 is greenish-yellow.','CrO3 is a red solid, not volatile here.'],
+e:'4Cl^{-} + Cr2O7^{2-} + 6H^{+} → 2CrO2Cl2 + 3H2O. Vapours into NaOH give yellow Na2CrO4; acetic acid + lead acetate → yellow PbCrO4.'},
+
+{id:'sa43',t:'Salt analysis',sub:'Anions',d:2,src:'New',k:'m',
+q:'Correct statement(s) about the chromyl chloride test:',
+o:['Bromides and iodides do not respond because they are oxidised by dichromate to Br2 and I2; no chromyl bromide or iodide is formed','HgCl2 responds strongly to the test','Chromium is in the +6 state in the orange-red vapour','The test is carried out with dil. H2SO4'],a:[0,2],
+w:['Br^{-}/I^{-} are oxidised to free halogen instead of forming CrO2X2.','HgCl2 is covalent and does not give the test.','CrO2Cl2: x + 2(−2) + 2(−1) = 0, x = +6.','Conc. H2SO4 is required to generate CrO2Cl2.'],
+e:'Chromyl chloride test is specific for ionic chlorides; Br^{-}, I^{-} give free Br2/I2, and covalent HgCl2 does not respond.'},
+
+{id:'sa44',t:'Salt analysis',sub:'Anions',d:2,src:'New',k:'s',
+q:'In the layer test, chlorine water is added to an iodide solution with CCl4; the CCl4 layer turns violet. On adding excess chlorine water, the violet colour disappears due to formation of',
+o:['I^{-}','HIO3','I3^{-}','HIO4'],a:1,
+w:['Cl2 is an oxidant; it cannot reduce I2 back to I^{-}.','I2 + 5Cl2 + 6H2O → 2HIO3 + 10HCl; iodic acid is colourless.','I3^{-} is brown and needs excess I^{-}.','Chlorine water oxidises I2 only to iodic acid (+5); periodic acid (+7) is not formed here.'],
+e:'Cl2 oxidises I^{-} to I2 (violet in CCl4) and excess Cl2 further oxidises I2 to colourless HIO3 (+5).'},
+
+{id:'sa45',t:'Salt analysis',sub:'Anions',d:3,src:'New',k:'s',
+q:'A solution containing both Br^{-} and I^{-} is shaken with CCl4 and chlorine water is added drop by drop. The sequence of colours in the CCl4 layer is',
+o:['orange-brown first, then violet','violet first; with more Cl2 water the violet disappears and orange-brown appears','only violet throughout','only orange-brown throughout'],a:1,
+w:['I^{-} (lower E°) is oxidised before Br^{-}.','I^{-} → I2 (violet) first; excess Cl2 converts I2 to colourless HIO3 and Br^{-} to Br2 (orange-brown).','Br2 colour appears with excess chlorine water.','I2 forms first, so violet must appear first.'],
+e:'E°(I2/I^{-}) = 0.54 V < E°(Br2/Br^{-}) = 1.07 V, so iodide is oxidised first; this sequential layer test detects both halides.'},
+
+{id:'sa46',t:'Salt analysis',sub:'Anions',d:2,src:'New',k:'s',
+q:'A salt contains both Br^{-} and NO3^{-}. Before performing the brown ring test, the solution is treated with',
+o:['AgNO3 solution','Ag2SO4 solution','BaCl2 solution','dil. HCl'],a:1,
+w:['AgNO3 would add nitrate itself, giving a false positive.','Ag2SO4 removes Br^{-} as AgBr without adding NO3^{-}.','BaCl2 does not remove Br^{-}.','HCl does not remove Br^{-}.'],
+e:'With conc. H2SO4, Br^{-} (and I^{-}) liberate Br2 (I2), giving a brown colour that masks the ring; they are removed with Ag2SO4.'},
+
+{id:'sa47',t:'Salt analysis',sub:'Anions',d:2,src:'New',k:'m',
+q:'When KBr is heated with conc. H2SO4, reddish-brown vapours are evolved. Correct statement(s):',
+o:['HBr is formed first','HBr reduces H2SO4 to SO2 and is itself oxidised to Br2','The reddish-brown vapours are of NO2','NaCl under identical conditions gives Cl2'],a:[0,1],
+w:['KBr + H2SO4 → KHSO4 + HBr.','2HBr + H2SO4 → Br2 + SO2 + 2H2O.','No nitrogen is present; the vapours are Br2.','HCl is not strong enough a reductant; NaCl gives only HCl gas.'],
+e:'HBr (and HI) are reducing enough to reduce conc. H2SO4; HCl is not. Hence Br^{-} gives Br2 but Cl^{-} gives colourless HCl.'},
+
+{id:'sa48',t:'Salt analysis',sub:'Anions',d:1,src:'New',k:'s',
+q:'An alkaline solution of a sulphide gives a violet (purple) colour with sodium nitroprusside. The coloured species is',
+o:['[Fe(CN)5NO]^{2-}','[Fe(CN)5NOS]^{4-}','[Fe(CN)6]^{4-}','Fe4[Fe(CN)6]3'],a:1,
+w:['This is the nitroprusside ion itself (red-brown solution).','S^{2-} adds to the NO ligand: Na4[Fe(CN)5NOS] is violet.','Ferrocyanide is pale yellow.','Prussian blue is unrelated to sulphide.'],
+e:'Na2S + Na2[Fe(CN)5NO] → Na4[Fe(CN)5NOS] (violet). A confirmatory test for S^{2-}.'},
+
+{id:'sa49',t:'Salt analysis',sub:'Anions',d:1,src:'New',k:'s',
+q:'Which observation confirms the presence of SO4^{2-} in the salt solution?',
+o:['White ppt with BaCl2 that dissolves in dil. HCl','White ppt with BaCl2 that is insoluble in conc. HCl','Black ppt with lead acetate','Yellow ppt with AgNO3'],a:1,
+w:['A ppt soluble in HCl indicates a salt of a weak acid, not sulphate.','BaSO4 is insoluble in conc. HCl/HNO3; this confirms sulphate.','Black PbS indicates sulphide; PbSO4 is white.','Yellow silver ppt indicates I^{-} (or Br^{-}, pale).'],
+e:'Ba^{2+} + SO4^{2-} → BaSO4 (white, insoluble in acids). Confirmatory: white PbSO4 with lead acetate, soluble in ammonium acetate.'},
+
+{id:'sa50',t:'Salt analysis',sub:'Anions',d:2,src:'New',k:'i',
+q:'What is the oxidation state of iron in the violet complex Na4[Fe(CN)5NOS] formed in the sulphide test? (Treat the nitrosyl ligand as NO^{+}.)',a:2,
+e:'x + 5(−1) + (+1) + (−2) = −4 (charge of the complex ion), so x = +2.'},
+
+{id:'sa51',t:'Salt analysis',sub:'Anions',d:3,src:'New',k:'i',
+q:'In the chromyl chloride test with NaCl: aNaCl + K2Cr2O7 + bH2SO4 → 2CrO2Cl2 + 2KHSO4 + cNaHSO4 + 3H2O. What is the value of b?',a:6,
+e:'4NaCl + K2Cr2O7 + 6H2SO4 → 2CrO2Cl2 + 2KHSO4 + 4NaHSO4 + 3H2O. S balance: b = 2 + 4 = 6 (H: 12 = 2 + 4 + 6 ✓).'},
+
+{id:'sa52',t:'Salt analysis',sub:'Anions',d:3,src:'New',k:'s',
+q:'Match the anion (sodium salt, Column I) with the observation unique to it (Column II).\nColumn I: (A) Cl^{-}  (B) Br^{-}  (C) I^{-}  (D) S^{2-}\nColumn II: (p) violet colour with sodium nitroprusside in alkaline medium  (q) orange-red vapours with K2Cr2O7 and conc. H2SO4 that give a yellow solution with NaOH  (r) white precipitate in a brown solution with CuSO4 solution  (s) orange-brown CCl4 layer with chlorine water',
+o:['A-q, B-s, C-r, D-p','A-q, B-r, C-s, D-p','A-s, B-q, C-r, D-p','A-q, B-s, C-p, D-r'],a:0,
+w:['CrO2Cl2; Br2 in CCl4; CuI + I2; [Fe(CN)5NOS]^{4-}.','Br^{-} does not reduce Cu^{2+}; I2 gives violet, not orange-brown, in CCl4.','Cl^{-} gives no colour in CCl4 with Cl2 water; Br^{-} gives no chromyl test.','S^{2-} with Cu^{2+} gives black CuS; I^{-} does not give the nitroprusside test.'],
+e:'Cl^{-}: chromyl chloride. Br^{-}: Br2 orange-brown in CCl4. I^{-}: 2Cu^{2+} + 4I^{-} → 2CuI + I2. S^{2-}: violet with nitroprusside.'},
+
+// ===================== IDENTIFY THE SALT =====================
+{id:'sa53',t:'Salt analysis',sub:'Identify the salt',d:3,src:'New',k:'s',
+p:'A colourless, water-soluble crystalline salt X shows the following. (i) Its solution gives a white precipitate with dil. HCl; the precipitate does not dissolve in hot water but dissolves in aqueous NH3 and reappears on adding dil. HNO3. (ii) Its solution, mixed with FeSO4 solution and conc. H2SO4 poured carefully down the side, gives a brown ring at the junction. (iii) On strong heating, X leaves a lustrous white metallic residue and evolves a brown gas along with a gas that rekindles a glowing splinter.',
+q:'X is',
+o:['AgNO3','Pb(NO3)2','Hg2(NO3)2','Hg(NO3)2'],a:0,
+w:['AgCl: insoluble in hot water, soluble in NH3, reprecipitated by HNO3; heating gives Ag, NO2, O2.','PbCl2 dissolves in hot water; heating leaves yellow PbO, not metal.','Hg2Cl2 turns black with NH3; it does not dissolve.','Hg^{2+} gives no precipitate with dil. HCl.'],
+e:'Ag^{+} (Group I, soluble in NH3) + NO3^{-} (brown ring). 2AgNO3 → 2Ag + 2NO2 + O2.'},
+
+{id:'sa54',t:'Salt analysis',sub:'Identify the salt',d:3,src:'New',k:'m',
+p:'A colourless, water-soluble crystalline salt X shows the following. (i) Its solution gives a white precipitate with dil. HCl; the precipitate does not dissolve in hot water but dissolves in aqueous NH3 and reappears on adding dil. HNO3. (ii) Its solution, mixed with FeSO4 solution and conc. H2SO4 poured carefully down the side, gives a brown ring at the junction. (iii) On strong heating, X leaves a lustrous white metallic residue and evolves a brown gas along with a gas that rekindles a glowing splinter.',
+q:'Which further observation(s) would an aqueous solution of X show?',
+o:['A brown precipitate with NaOH solution','A yellow precipitate with KI, insoluble in aqueous NH3','A yellow precipitate with K2CrO4','A black precipitate with aqueous NH3'],a:[0,1],
+w:['2Ag^{+} + 2OH^{-} → Ag2O (brown) + H2O.','AgI (yellow) does not dissolve in NH3.','Ag2CrO4 is brick-red, not yellow.','Ag^{+} gives brown Ag2O, which dissolves in excess NH3; black is for Hg2^{2+}.'],
+e:'Ag^{+}: Ag2O brown (NaOH), AgI yellow (NH3-insoluble), Ag2CrO4 brick-red, soluble [Ag(NH3)2]^{+} with excess NH3.'},
+
+{id:'sa55',t:'Salt analysis',sub:'Identify the salt',d:2,src:'New',k:'i',
+p:'A colourless, water-soluble crystalline salt X shows the following. (i) Its solution gives a white precipitate with dil. HCl; the precipitate does not dissolve in hot water but dissolves in aqueous NH3 and reappears on adding dil. HNO3. (ii) Its solution, mixed with FeSO4 solution and conc. H2SO4 poured carefully down the side, gives a brown ring at the junction. (iii) On strong heating, X leaves a lustrous white metallic residue and evolves a brown gas along with a gas that rekindles a glowing splinter.',
+q:'In step (iii), how many moles of gas in total are evolved from 2 mol of X?',a:3,
+e:'2AgNO3 → 2Ag + 2NO2 + O2: 2 mol NO2 + 1 mol O2 = 3 mol of gas.'},
+
+{id:'sa56',t:'Salt analysis',sub:'Identify the salt',d:3,src:'New',k:'s',
+p:'An aqueous solution containing two cations gives no precipitate with dil. HCl, nor with H2S in dil. HCl. On adding NH4Cl and NH4OH, a green precipitate P is obtained. The filtrate, on passing H2S, gives a buff (flesh-coloured) precipitate Q. P, boiled with NaOH and H2O2, gives a yellow solution R. Q dissolves in dil. HCl, and this solution, boiled with PbO2 and conc. HNO3 (after removing H2S and chloride), gives a purple solution S.',
+q:'The two cations are',
+o:['Cr^{3+} and Zn^{2+}','Fe^{3+} and Mn^{2+}','Cr^{3+} and Mn^{2+}','Al^{3+} and Mn^{2+}'],a:2,
+w:['ZnS is white, not buff; zinc gives no purple test.','Fe(OH)3 is reddish-brown, not green, and gives no yellow solution.','Green Cr(OH)3 → yellow CrO4^{2-}; buff MnS → purple MnO4^{-}.','Al(OH)3 is white and gives a colourless aluminate.'],
+e:'P = Cr(OH)3, R = Na2CrO4, Q = MnS, S = HMnO4 (MnO4^{-}).'},
+
+{id:'sa57',t:'Salt analysis',sub:'Identify the salt',d:3,src:'New',k:'m',
+p:'An aqueous solution containing two cations gives no precipitate with dil. HCl, nor with H2S in dil. HCl. On adding NH4Cl and NH4OH, a green precipitate P is obtained. The filtrate, on passing H2S, gives a buff (flesh-coloured) precipitate Q. P, boiled with NaOH and H2O2, gives a yellow solution R. Q dissolves in dil. HCl, and this solution, boiled with PbO2 and conc. HNO3 (after removing H2S and chloride), gives a purple solution S.',
+q:'Correct statement(s):',
+o:['R turns orange on acidification with dil. H2SO4','R, acidified with acetic acid, gives a yellow precipitate with lead acetate','The oxidation state of Mn in S is +6','Q dissolves in cold dil. HCl'],a:[0,1,3],
+w:['2CrO4^{2-} + 2H^{+} → Cr2O7^{2-} (orange) + H2O.','PbCrO4 (yellow) confirms chromium.','S contains MnO4^{-}, Mn +7; +6 is green manganate.','MnS has relatively high K_{sp} and dissolves in dil. HCl.'],
+e:'Cr: green Cr(OH)3 → yellow CrO4^{2-} → orange Cr2O7^{2-} / yellow PbCrO4. Mn: buff MnS → purple MnO4^{-} (+7).'},
+
+{id:'sa58',t:'Salt analysis',sub:'Identify the salt',d:3,src:'New',k:'s',
+p:'A white salt Y imparts a brick-red colour to the flame. Its aqueous solution gives with AgNO3 a pale-yellow precipitate that is sparingly soluble in dilute NH3 but dissolves in concentrated NH3. Chlorine water added to its solution in presence of CCl4 gives an orange-brown CCl4 layer. Its solution gives a white precipitate with ammonium oxalate that is insoluble in acetic acid.',
+q:'Y is',
+o:['CaCl2','CaBr2','CaI2','BaBr2'],a:1,
+w:['AgCl is white and readily soluble in dil. NH3; no colour in CCl4.','Ca^{2+} (brick-red, oxalate) + Br^{-} (pale-yellow AgBr, orange-brown Br2).','AgI is yellow and insoluble even in conc. NH3; CCl4 layer would be violet.','Ba^{2+} gives an apple-green flame.'],
+e:'Brick-red flame + CaC2O4 → Ca^{2+}; pale-yellow AgBr + Br2 in CCl4 → Br^{-}. Y = CaBr2.'},
+
+{id:'sa59',t:'Salt analysis',sub:'Identify the salt',d:3,src:'New',k:'m',
+p:'A white salt Y imparts a brick-red colour to the flame. Its aqueous solution gives with AgNO3 a pale-yellow precipitate that is sparingly soluble in dilute NH3 but dissolves in concentrated NH3. Chlorine water added to its solution in presence of CCl4 gives an orange-brown CCl4 layer. Its solution gives a white precipitate with ammonium oxalate that is insoluble in acetic acid.',
+q:'Which other test(s) would be positive for solid Y?',
+o:['Vapours with K2Cr2O7 and conc. H2SO4 that, passed into NaOH, give a yellow solution','Reddish-brown vapours on heating with conc. H2SO4','Reddish-brown vapours on heating with MnO2 and conc. H2SO4','Violet vapours on heating with conc. H2SO4'],a:[1,2],
+w:['Br^{-} is oxidised to Br2 (no CrO2Br2); Br2 in NaOH gives a colourless solution, not yellow chromate.','HBr formed reduces H2SO4; Br2 vapours are reddish-brown.','MnO2 oxidises HBr to Br2.','Violet vapours (I2) indicate iodide.'],
+e:'Br^{-} gives Br2 with conc. H2SO4 (alone or with MnO2) but no chromyl chloride.'},
+
+{id:'sa60',t:'Salt analysis',sub:'Identify the salt',d:2,src:'New',k:'i',
+p:'A white salt Y imparts a brick-red colour to the flame. Its aqueous solution gives with AgNO3 a pale-yellow precipitate that is sparingly soluble in dilute NH3 but dissolves in concentrated NH3. Chlorine water added to its solution in presence of CCl4 gives an orange-brown CCl4 layer. Its solution gives a white precipitate with ammonium oxalate that is insoluble in acetic acid.',
+q:'When Y is heated with excess conc. H2SO4, the overall reaction gives CaSO4, Br2, SO2 and H2O. How many moles of H2SO4 are consumed per mole of Y?',a:2,
+e:'CaBr2 + H2SO4 → CaSO4 + 2HBr; 2HBr + H2SO4 → Br2 + SO2 + 2H2O. Overall: CaBr2 + 2H2SO4 → CaSO4 + Br2 + SO2 + 2H2O.'},
+
+{id:'sa61',t:'Salt analysis',sub:'Identify the salt',d:3,src:'New',k:'s',
+q:'Match the observations (Column I) with the salt (Column II).\nColumn I: (A) white ppt with dil. HCl, soluble in hot water; black ppt with H2S; brown ring test positive  (B) blue solution; with KI gives a white ppt in a brown solution; white ppt with BaCl2 insoluble in HCl  (C) white gelatinous ppt with NH4OH/NH4Cl, soluble in NaOH; white ppt with AgNO3, soluble in dil. NH3  (D) yellow ppt with K2CrO4 in acetic acid; apple-green flame; violet CCl4 layer with chlorine water\nColumn II: (p) AlCl3  (q) BaI2  (r) Pb(NO3)2  (s) CuSO4  (t) ZnCl2',
+o:['A-r, B-s, C-p, D-q','A-r, B-s, C-t, D-q','A-s, B-r, C-p, D-q','A-r, B-q, C-p, D-s'],a:0,
+w:['PbCl2/PbS/NO3^{-}; CuI + I2 and BaSO4; Al(OH)3 + AgCl; BaCrO4 + I2.','Zn^{2+} gives no ppt with NH4OH/NH4Cl (forms [Zn(NH3)4]^{2+}).','CuSO4 gives no ppt with dil. HCl; Pb(NO3)2 is colourless.','BaI2 gives no white ppt with KI; CuSO4 gives a bluish-green flame and no yellow ppt with K2CrO4.'],
+e:'A: Pb^{2+} + NO3^{-}. B: Cu^{2+} + SO4^{2-}. C: Al^{3+} + Cl^{-}. D: Ba^{2+} + I^{-}.'},
+
+// ===================== JEE MAIN SCOPE =====================
+{id:'sa62',t:'Salt analysis',sub:'JEE Main scope',d:1,src:'New',k:'s',
+q:'A salt evolves a gas with NaOH on warming; the gas gives a brown precipitate with Nessler’s reagent (alkaline K2[HgI4]). The brown precipitate is',
+o:['HgI2','HgO·Hg(NH2)I','Hg2I2','[Hg(NH3)4]I2'],a:1,
+w:['HgI2 is scarlet and dissolves in excess KI.','Iodide of Millon’s base, HgO·Hg(NH2)I, is brown; confirms NH4^{+}.','Hg2I2 is greenish-yellow and not formed here.','No such brown ammine precipitate forms.'],
+e:'NH4^{+} + OH^{-} → NH3; 2K2[HgI4] + NH3 + 3KOH → HgO·Hg(NH2)I (brown) + 7KI + 2H2O.'},
+
+{id:'sa63',t:'Salt analysis',sub:'JEE Main scope',d:2,src:'New',k:'i',
+q:'Ni^{2+} is confirmed by a rosy-red precipitate with dimethylglyoxime (dmgH) in ammoniacal medium, [Ni(dmgH)2]. How many intramolecular O–H···O hydrogen bonds are present in one molecule of this complex?',a:2,
+e:'Square-planar Ni(II) with two dmgH^{-} ligands; each pair of facing oxime O atoms is linked by one O–H···O bond, giving 2 hydrogen bonds.'},
+
+{id:'sa64',t:'Salt analysis',sub:'JEE Main scope',d:1,src:'New',k:'m',
+q:'A salt gives a colourless, odourless gas with dil. HCl that turns lime water milky. Correct statement(s) about this test for CO3^{2-}:',
+o:['Effervescence occurs only on warming, never in the cold','The milkiness is due to CaCO3','The milkiness disappears on passing excess gas, due to soluble Ca(HCO3)2','The gas also turns acidified K2Cr2O7 green'],a:[1,2],
+w:['Carbonates effervesce briskly with dil. HCl even in the cold.','Ca(OH)2 + CO2 → CaCO3 (white) + H2O.','CaCO3 + CO2 + H2O → Ca(HCO3)2, soluble.','CO2 is not a reducing agent; SO2 turns dichromate green.'],
+e:'CO3^{2-} + 2H^{+} → CO2 + H2O; CO2 turns lime water milky (CaCO3), clears with excess (Ca(HCO3)2). Dichromate test distinguishes SO2.'},
+
+{id:'sa65',t:'Salt analysis',sub:'JEE Main scope',d:2,src:'New',k:'s',
+q:'A salt solution gives a brown ring with FeSO4 even when dil. acetic acid (instead of conc. H2SO4) is used. The anion present is',
+o:['NO3^{-}','NO2^{-}','Br^{-}','SO4^{2-}'],a:1,
+w:['Nitrate needs conc. H2SO4 to be reduced by Fe^{2+}.','Nitrite is reduced to NO by Fe^{2+} in dilute acid; NO forms the brown complex.','Br^{-} gives no NO; with dil. acid it gives no colour.','Sulphate gives no brown ring.'],
+e:'NO2^{-} + Fe^{2+} + 2H^{+} → NO + Fe^{3+} + H2O in dilute acid. Nitrite must be destroyed (e.g. with sulphamic acid/urea) before testing nitrate.'}
+]);

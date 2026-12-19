@@ -120,7 +120,7 @@ img{max-width:100%;display:block}
 .nav{display:flex;gap:24px;align-items:center}
 .nav a{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.05em;color:var(--ink-soft);transition:color .2s}
 .nav a:hover{color:var(--accent)}
-@media(max-width:720px){.nav a:not(.themeBtn){display:none}}
+@media(max-width:1000px){.nav{gap:14px}}@media(max-width:720px){.nav a:not(.themeBtn){display:none}}
 .themeBtn{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center;color:var(--ink);transition:border-color .2s,transform .3s}
 .themeBtn:hover{border-color:var(--accent);transform:rotate(15deg)}
 .themeBtn svg{width:16px;height:16px}
@@ -404,6 +404,7 @@ section{padding:72px 0}
       <a href="#mechanism">Mechanism</a>
       <a href="#products">Products</a>
       <a href="#log">Field Notes</a>
+      <a href="#resources">For JEE</a>
       <a href="#coursework">Coursework</a>
       <a href="#ask">Ask</a>
       <button class="themeBtn nav" id="themeBtn" aria-label="Toggle light or dark theme"></button>
@@ -627,11 +628,60 @@ section{padding:72px 0}
   </div>
 </section>
 
-<a id="coursework"></a>
+<a id="resources"></a>
 <section>
   <div class="wrap">
     <div class="sec-head">
       <span class="idx">05 /</span>
+      <h2>Free for JEE Students</h2>
+      <span class="meta">Notes &amp; practice I made for my students</span>
+    </div>
+    <p class="intro" style="max-width:46em;color:var(--ink-soft);font-size:15px;margin-bottom:18px">Eleven years of teaching JEE Chemistry, turned into things a student can open tonight. Free, no sign-up.</p>
+
+    <!-- RESOURCES: to add one, copy a cw-card below. Files live in /resources/
+         (lowercase-with-dashes names). Newest first. Also add web pages
+         (not PDFs) to sitemap.xml. -->
+    <div class="cw-grid">
+
+      <div class="cw-card">
+        <div class="cw-kicker">Practice app · Inorganic Chemistry</div>
+        <h4>Inorganic Practice for JEE Advanced</h4>
+        <p>483 questions and 240 flashcards across coordination compounds, colour, salt analysis and the s, p, d and f-blocks. Practise by chapter, take timed mock tests with real JEE marking, and every answer explains why. Progress saves on your device.</p>
+        <div class="cw-tags"><span class="cw-tag">483 Questions</span><span class="cw-tag">240 Flashcards</span><span class="cw-tag">Mock Tests</span><span class="cw-tag">JEE Advanced</span></div>
+        <div class="cw-links">
+          <a class="primary" href="resources/inorganic-practice/" target="_blank" rel="noopener">Start practising ↗</a>
+        </div>
+      </div>
+
+      <div class="cw-card">
+        <div class="cw-kicker">Notes · 24 pages · PDF</div>
+        <h4>Colour in Inorganic Chemistry</h4>
+        <p>Why ions, complexes and precipitates have the colours they do: d–d transitions, charge transfer, polarisation and flame colours, then master colour tables and 30 JEE questions (past papers and new) with step-by-step solutions.</p>
+        <div class="cw-tags"><span class="cw-tag">Crystal Field Theory</span><span class="cw-tag">Colour Tables</span><span class="cw-tag">30 Solved Questions</span></div>
+        <div class="cw-links">
+          <a class="primary" href="resources/colour-in-inorganic-chemistry-jee.pdf" target="_blank" rel="noopener">Open the PDF ↗</a>
+        </div>
+      </div>
+
+      <div class="cw-card">
+        <div class="cw-kicker">Notes · 37 pages · PDF</div>
+        <h4>Qualitative Tests: Organic &amp; Inorganic</h4>
+        <p>Every test JEE asks, in one format: reagent, observation, inference and the reaction with structures, plus the trap examiners like. Covers functional-group tests and the full salt-analysis scheme, from dry tests to Group VI.</p>
+        <div class="cw-tags"><span class="cw-tag">Salt Analysis</span><span class="cw-tag">Functional Groups</span><span class="cw-tag">JEE Main &amp; Advanced</span></div>
+        <div class="cw-links">
+          <a class="primary" href="resources/jee-qualitative-tests-organic-inorganic.pdf" target="_blank" rel="noopener">Open the PDF ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<a id="coursework"></a>
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="idx">06 /</span>
       <h2>HelloPM Coursework</h2>
       <span class="meta">Assignments &amp; artifacts from the program</span>
     </div>
@@ -750,7 +800,7 @@ section{padding:72px 0}
 <section>
   <div class="wrap">
     <div class="sec-head">
-      <span class="idx">06 /</span>
+      <span class="idx">07 /</span>
       <h2>Ask My Portfolio</h2>
       <span class="meta">Answers from my real work</span>
     </div>
@@ -833,6 +883,8 @@ const ABOUT_ME = `Himanshu Jain is a Chemistry faculty member (Aakash, FIITJEE, 
 Socho (chalosocho.in) is his flagship build and the one to lead with: a voice-first Socratic tutor for students aged 11-14, in six languages (Hindi, Hinglish, English, Spanish, French, Portuguese) — it responds to how a student is reasoning, not just whether their final answer is right, and it's live now with real students, not a demo. Socho was picked Top 6 and won 3rd place at the HelloPM AI Buildathon, judged against 47 submissions from 59 builders. Always mention the live link chalosocho.in when discussing it.
 
 Other strong builds: ChemIQ, a RAG-based JEE Chemistry assistant with hybrid BM25+vector retrieval, Groq vision for handwritten slides, and a multi-stage grading pipeline; plus PM Quest, Tailor, Funded Agent, VoiceSkill, and Discovery Funnel.
+
+Free resources for JEE students (in the "For JEE" section of the site): an Inorganic Chemistry practice app for JEE Advanced with 483 questions, 240 flashcards and timed mock tests with JEE marking; and two PDF note booklets, "Colour in Inorganic Chemistry" (24 pages, with 30 solved questions) and "Qualitative Tests: Organic & Inorganic" (37 pages).
 
 Certifications (all verifiable, linked on the site): AI Product Management — a 4-month live program (HelloPM); AI Builder Sprint 2026, a 3-day build sprint (HelloPM); AI Builder Series #BuildinPublic Challenge, featured in the HelloPM Hall of Fame; 3rd Place, HelloPM AI Buildathon, for Socho; and AI Fluency: Framework & Foundations, AI Fluency for Educators, and Claude 101 (Anthropic Education).
 
