@@ -30,15 +30,17 @@ Netlify/GitHub Pages also work for the whole site except the live AI (auto-falls
    `repo` = public github URL ("" hides the Code button).
 3. **ABOUT_ME** — keeps Ask-widget answers current.
 
-## Free JEE resources ("For JEE" section, #resources)
-Inbox: `Desktop\Portfolio uploads`. Drop new notes/apps there, then ask Claude to "add the new uploads".
+## Free JEE resources (the "For JEE" tab → /resources/)
+The homepage has only the "For JEE" nav tab (kept visible on phones); everything lives on
+`resources/index.html`. Inbox: `Desktop\Portfolio uploads`. Drop new notes/apps there, then ask
+Claude to "add the new uploads".
 1. Files go in `resources/`: PDFs renamed lowercase-with-dashes; an app keeps its own folder
    (`resources/<app-name>/index.html`). A zip that just bundles files already in the folder is skipped.
-2. Homepage: copy one `cw-card` in the #resources section (newest first): kicker (type · pages),
-   title, 2-3 sentence description, tags, one link.
+2. On `resources/index.html`, copy one `card` (newest first): kicker (type · pages), title,
+   2-3 sentence description, tags, one link.
 3. An app page also gets title/description/canonical/og tags, the favicon, a credit link back to
-   `/#resources`, and a line in `sitemap.xml`. PDFs need no sitemap entry.
-4. Add one line to ABOUT_ME so the Ask widget knows about it.
+   `/resources/`, and a line in `sitemap.xml`. PDFs need no sitemap entry.
+4. Add it to the resources line in ABOUT_ME so the Ask widget knows about it.
 What's already added = what's in `resources/`; anything in the inbox not there is new.
 
 ## BEFORE you make ChemIQ public or link any repo — scan for secrets
