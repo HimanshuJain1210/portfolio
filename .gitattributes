@@ -1,0 +1,6 @@
+# Never convert line endings in documents/images (autocrlf is on for this repo)
+*.pdf  binary
+*.pptx binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
