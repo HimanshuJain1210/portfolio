@@ -43,6 +43,14 @@ Claude to "add the new uploads".
 4. Add it to the resources line in ABOUT_ME so the Ask widget knows about it.
 What's already added = what's in `resources/`; anything in the inbox not there is new.
 
+**Advanced Practice Sheets** (sub-tab → `resources/advanced-practice/`). Source folder:
+`Desktop\Revision Advanced Target`. Each sheet is one `<li>` in its chapter with Questions /
+Answer key / Solutions links; PDFs named `<chapter>-<set>-<questions|answer-key|solutions>.pdf`.
+Publish only sheets that are your own: no book or coaching-module questions (the "Hardest
+Questions" sets, RC Mukherjee, and Organic Combined while its Section 5 has Black Book
+questions), no teacher-only or duplicate copies. Name Reactions is published from the student
+paper + its solutions (1 of 61 adapted from the Black Book, accepted 2026-12-20).
+
 ## BEFORE you make ChemIQ public or link any repo — scan for secrets
 All your repos touch Groq/Supabase. Run in each repo folder locally:
     git log -p | grep -iE "gsk_|sk-|eyJ|api[_-]?key|secret|GROQ|SUPABASE|SERVICE_ROLE" | head
