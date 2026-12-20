@@ -284,7 +284,7 @@ e:'Mn^{3+}: 3d^{4}. CN^{-} pairs two electrons, leaving two 3d orbitals empty fo
 q:'Which of the following are recognised limitations of valence bond theory for coordination compounds?',
 o:['It does not explain the colour of complexes','It does not distinguish between weak-field and strong-field ligands','It does not give a quantitative interpretation of magnetic data','It cannot assign any hybridisation to [Ni(CN)4]^{2-}'],a:[0,1,2],
 w:['VBT has no description of electronic transitions between d levels.','VBT cannot explain why CN^{-} pairs electrons but F^{-} does not.','It only predicts the number of unpaired electrons, nothing quantitative beyond that.','VBT does assign dsp^{2} to [Ni(CN)4]^{2-}; this is not a limitation.'],
-e:'NCERT limitations of VBT: involves assumptions; no quantitative interpretation of magnetic data; no explanation of colour; no quantitative stability; cannot reliably predict tetrahedral vs square planar; no weak/strong ligand distinction.'},
+e:'Standard limitations of VBT: involves assumptions; no quantitative interpretation of magnetic data; no explanation of colour; no quantitative stability; cannot reliably predict tetrahedral vs square planar; no weak/strong ligand distinction.'},
 
 {id:'co49',t:'Coordination',sub:'VBT & magnetism',d:2,src:'New',k:'i',
 q:'How many of the following are paramagnetic? [CoCl4]^{2-}, [Co(NH3)6]^{3+}, [Ni(NH3)6]^{2+}, [Fe(CN)6]^{4-}, [MnCl4]^{2-}, [Cu(CN)4]^{3-}, [Ni(CO)4], [CoF6]^{3-}',

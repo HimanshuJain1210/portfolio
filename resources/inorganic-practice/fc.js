@@ -8,7 +8,7 @@ window.FC.push(...[
 {id:'fc6', t:'Colour', sub:'Complexes', f:'Prussian blue: formula and how formed?', b:'Fe4[Fe(CN)6]3, intense blue; Fe^{3+} + [Fe(CN)6]^{4-} (potassium ferrocyanide).'},
 {id:'fc7', t:'Colour', sub:'Complexes', f:'Colour of CuSO4·5H2O vs anhydrous CuSO4?', b:'Pentahydrate: blue; anhydrous: white. Without H2O ligands the weaker sulphate field shifts the d–d band out of the visible region.'},
 {id:'fc8', t:'Colour', sub:'Origin of colour', f:'Why is [Ti(H2O)6]^{3+} violet?', b:'d^{1}: t_{2g}^{1} → e_{g}^{1} (d–d) transition absorbs yellow-green light (~498 nm); complementary violet is seen.'},
-{id:'fc9', t:'Colour', sub:'Origin of colour', f:'NCERT: [Ti(H2O)6]Cl3 heated to remove water — colour and reason?', b:'NCERT states it becomes colourless: in the absence of ligands there is no crystal-field splitting, so no d–d transition.'},
+{id:'fc9', t:'Colour', sub:'Origin of colour', f:'[Ti(H2O)6]Cl3 heated to remove water — colour and reason?', b:'It becomes colourless: in the absence of ligands there is no crystal-field splitting, so no d–d transition.'},
 {id:'fc10', t:'Colour', sub:'Origin of colour', f:'Rule linking absorbed and observed colour?', b:'Observed colour is the complementary colour of the light absorbed.'},
 {id:'fc11', t:'Colour', sub:'Origin of colour', f:'Stronger-field ligand: effect on wavelength absorbed?', b:'Larger Δ_{o} → higher-energy, i.e. shorter-wavelength, light absorbed.'},
 {id:'fc12', t:'Colour', sub:'Origin of colour', f:'Why is Zn^{2+} colourless?', b:'3d^{10}: completely filled d subshell, no d–d transition possible.'},

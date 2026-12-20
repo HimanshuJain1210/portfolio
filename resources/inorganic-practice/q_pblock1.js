@@ -4,7 +4,7 @@ window.QB.push(...[
 {id:'pa1',t:'p-Block',sub:'Group 13',d:1,src:'New',k:'s',
 q:'The correct order of first ionisation enthalpy of Group 13 elements is',
 o:['B > Tl > Ga > Al > In','B > Al > Ga > In > Tl','B > Ga > Al > Tl > In','Tl > B > Ga > Al > In'],a:0,
-w:['NCERT values (kJ mol^{-1}): B 801, Tl 589, Ga 579, Al 577, In 558.','Assumes a smooth fall; ignores poor shielding by d and f electrons in Ga and Tl.','Tl (589) is higher than both Ga and Al, so Tl cannot be below Al.','B (801) has by far the highest IE; Tl is well below it.'],
+w:['Standard values (kJ mol^{-1}): B 801, Tl 589, Ga 579, Al 577, In 558.','Assumes a smooth fall; ignores poor shielding by d and f electrons in Ga and Tl.','Tl (589) is higher than both Ga and Al, so Tl cannot be below Al.','B (801) has by far the highest IE; Tl is well below it.'],
 e:'IE does not fall smoothly: the poorly shielding 3d^{10} (Ga) and 4f^{14} 5d^{10} (Tl) electrons raise Z_{eff}, so Ga ≈ Al and Tl > In.'},
 
 {id:'pa2',t:'p-Block',sub:'Group 13',d:1,src:'New',k:'s',
@@ -32,7 +32,7 @@ w:['The 6s^{2} pair is reluctant to take part in bonding, so Tl^{+} is the stabl
 e:'Down Group 13 the ns^{2} electrons become increasingly inert (poor shielding by d and f electrons), so the +1 state gains stability: Tl^{+} > Tl^{3+}. TlI3 is thallium(I) triiodide, Tl^{+}I3^{-}.'},
 
 {id:'pa6',t:'p-Block',sub:'Group 13',d:1,src:'New',k:'s',
-q:'Using NCERT (Pauling) values, which Group 13 element has the lowest electronegativity?',
+q:'Using Pauling values, which Group 13 element has the lowest electronegativity?',
 o:['B','Al','Ga','Tl'],a:1,
 w:['B is the most electronegative (2.0).','Al is lowest (1.5); EN then rises slightly down the group.','Ga is 1.6, higher than Al due to poor 3d shielding.','Tl is 1.8, higher than Al, Ga and In.'],
 e:'EN falls from B (2.0) to Al (1.5) and then increases marginally (Ga 1.6, In 1.7, Tl 1.8) because of differences in atomic size and poor shielding by d/f electrons.'},
@@ -119,7 +119,7 @@ e:'Catenation depends on the strength of the element–element bond. The C–C b
 {id:'pa20',t:'p-Block',sub:'Group 14',d:2,src:'New',k:'m',
 q:'Which of the following statements about Group 14 elements is/are correct?',
 o:['The first ionisation enthalpy of Pb is slightly higher than that of Sn','The stability of the +2 oxidation state increases down the group','Sn^{2+} is more stable than Sn^{4+}','GeO2 is acidic whereas SnO2 is amphoteric'],a:[0,1,3],
-w:['NCERT: Sn 708, Pb 715 kJ mol^{-1}, due to poor shielding by 4f and 5d electrons.','Inert pair effect makes +2 more stable down the group (Pb^{2+} > Pb^{4+}).','Sn^{4+} is more stable; that is why SnCl2 acts as a reducing agent.','CO2, SiO2, GeO2 are acidic; SnO2 and PbO2 are amphoteric.'],
+w:['Sn 708, Pb 715 kJ mol^{-1}, due to poor shielding by 4f and 5d electrons.','Inert pair effect makes +2 more stable down the group (Pb^{2+} > Pb^{4+}).','Sn^{4+} is more stable; that is why SnCl2 acts as a reducing agent.','CO2, SiO2, GeO2 are acidic; SnO2 and PbO2 are amphoteric.'],
 e:'IE falls from C to Sn but rises slightly at Pb (poor d/f shielding). +2 state stability grows down the group; for Sn, +4 is still more stable, while for Pb, +2 is more stable.'},
 
 {id:'pa21',t:'p-Block',sub:'Group 14',d:1,src:'New',k:'s',
@@ -131,7 +131,7 @@ e:'Diamond is a giant covalent network of sp^{3} carbons (C–C 154 pm). Breakin
 {id:'pa22',t:'p-Block',sub:'Group 14',d:2,src:'New',k:'m',
 q:'Which of the following statements about allotropes of carbon is/are correct?',
 o:['Fullerenes are made by heating graphite in an electric arc in the presence of an inert gas such as He or Ar','Fullerenes have dangling bonds at their edges, like graphite sheets','Graphite is thermodynamically more stable than diamond at 298 K','In C60 each carbon atom forms three σ bonds and is sp^{2} hybridised'],a:[0,2,3],
-w:['NCERT method; the sooty product is rich in C60 with some C70.','Fullerenes are closed cages with no dangling bonds; hence called the only pure form of carbon.','Δ_{f}H° of graphite is taken as zero; diamond is slightly higher in enthalpy.','Each C bonds to three others; the remaining electron is in a delocalised π system.'],
+w:['Standard method; the sooty product is rich in C60 with some C70.','Fullerenes are closed cages with no dangling bonds; hence called the only pure form of carbon.','Δ_{f}H° of graphite is taken as zero; diamond is slightly higher in enthalpy.','Each C bonds to three others; the remaining electron is in a delocalised π system.'],
 e:'Graphite is the standard state of carbon. C60 is a closed cage (soccer-ball shape) of sp^{2} carbons, made in an electric arc under He/Ar.'},
 
 {id:'pa23',t:'p-Block',sub:'Group 14',d:2,src:'New',k:'s',
@@ -206,7 +206,7 @@ e:'Pb3O4 = 2PbO·PbO2. Pb3O4 + 4HNO3 → 2Pb(NO3)2 + PbO2 (brown) + 2H2O. Only t
 {id:'pa35',t:'p-Block',sub:'Group 14',d:3,src:'New',k:'m',
 q:'Which of the following statements about lead compounds is/are correct?',
 o:['PbI4 is a stable yellow solid','Pb3O4 behaves as a mixed oxide, 2PbO·PbO2','PbCl4 decomposes on gentle warming to PbCl2 and Cl2','PbO and PbO2 are both amphoteric'],a:[1,2,3],
-w:['PbI4 does not exist: Pb(IV) oxidises I^{-} to I2 and gets reduced to Pb(II).','Two Pb(II) and one Pb(IV); reacts with HNO3 leaving PbO2.','PbCl4 → PbCl2 + Cl2: +2 is the stable state of Pb.','NCERT: SnO, PbO, SnO2 and PbO2 are amphoteric.'],
+w:['PbI4 does not exist: Pb(IV) oxidises I^{-} to I2 and gets reduced to Pb(II).','Two Pb(II) and one Pb(IV); reacts with HNO3 leaving PbO2.','PbCl4 → PbCl2 + Cl2: +2 is the stable state of Pb.','SnO, PbO, SnO2 and PbO2 are amphoteric.'],
 e:'Inert pair effect makes Pb(II) more stable than Pb(IV); Pb(IV) compounds are oxidising, and Pb(IV) cannot coexist with the reducing I^{-}.'},
 
 // ===================== GROUP 15 =====================
@@ -220,7 +220,7 @@ e:'The triple bond in N2 (one σ, two π; bond order 3) is very strong, so N2 re
 q:'Very pure dinitrogen is obtained by',
 o:['heating NH4Cl with NaNO2 solution','heating (NH4)2Cr2O7','thermal decomposition of barium azide, Ba(N3)2','fractional distillation of liquid air'],a:2,
 w:['This laboratory method gives N2 contaminated with small amounts of NO and HNO3.','Gives N2 with Cr2O3, used for demonstration, not the purest method.','Ba(N3)2 → Ba + 3N2 gives very pure N2.','Commercial method; N2 contains traces of Ar and other gases.'],
-e:'NCERT: very pure nitrogen is obtained by thermal decomposition of sodium or barium azide: Ba(N3)2 → Ba + 3N2.'},
+e:'Very pure nitrogen is obtained by thermal decomposition of sodium or barium azide: Ba(N3)2 → Ba + 3N2.'},
 
 {id:'pa38',t:'p-Block',sub:'Group 15',d:1,src:'New',k:'s',
 q:'Ammonia gas prepared in the laboratory is dried by passing it over',
@@ -231,7 +231,7 @@ e:'A basic gas must be dried with a basic drying agent. Lab preparation: 2NH4Cl 
 {id:'pa39',t:'p-Block',sub:'Group 15',d:2,src:'New',k:'m',
 q:'Regarding the Haber process, N2(g) + 3H2(g) ⇌ 2NH3(g), which statement(s) is/are correct?',
 o:['Iron oxide with small amounts of K2O and Al2O3 is used as catalyst','A temperature of about 700 K is used as a compromise between rate and yield','Increasing the pressure decreases the yield of NH3','The formation of NH3 is endothermic'],a:[0,1],
-w:['NCERT catalyst: iron oxide promoted with K2O and Al2O3.','Low T favours yield (exothermic), but rate would be too slow; about 700 K is used.','4 mol gas → 2 mol gas; high pressure (about 200 atm) increases yield.','Δ_{f}H° of NH3 = −46.1 kJ mol^{-1}: exothermic.'],
+w:['Standard catalyst: iron oxide promoted with K2O and Al2O3.','Low T favours yield (exothermic), but rate would be too slow; about 700 K is used.','4 mol gas → 2 mol gas; high pressure (about 200 atm) increases yield.','Δ_{f}H° of NH3 = −46.1 kJ mol^{-1}: exothermic.'],
 e:'The forward reaction is exothermic and reduces gas moles, so high pressure (about 200 × 10^{5} Pa) and moderate temperature (about 700 K) with an iron catalyst are used.'},
 
 {id:'pa40',t:'p-Block',sub:'Group 15',d:1,src:'New',k:'s',
@@ -248,7 +248,7 @@ e:'N2O (N–N–O), N2O3 (O=N–NO2) and N2O4 (O2N–NO2) have N–N bonds. NO a
 {id:'pa42',t:'p-Block',sub:'Group 15',d:3,src:'New',k:'s',
 q:'Match the oxide of nitrogen (Column I) with its method of preparation (Column II).\nColumn I: (A) N2O  (B) NO  (C) N2O3  (D) N2O5\nColumn II: (p) dehydration of HNO3 with P4O10  (q) NaNO2 + FeSO4 + H2SO4  (r) heating NH4NO3  (s) NO + N2O4 combined at 250 K (blue solid)',
 o:['A-r, B-q, C-s, D-p','A-q, B-r, C-s, D-p','A-r, B-q, C-p, D-s','A-s, B-q, C-r, D-p'],a:0,
-w:['All four pairings match the NCERT preparations.','NH4NO3 gives N2O, not NO; the Fe^{2+}/NO2^{-} reaction gives NO.','N2O3 is the blue solid from NO + N2O4; N2O5 comes from HNO3 + P4O10.','NH4NO3 → N2O + 2H2O; N2O3 is not made from it.'],
+w:['All four pairings match the standard preparations.','NH4NO3 gives N2O, not NO; the Fe^{2+}/NO2^{-} reaction gives NO.','N2O3 is the blue solid from NO + N2O4; N2O5 comes from HNO3 + P4O10.','NH4NO3 → N2O + 2H2O; N2O3 is not made from it.'],
 e:'NH4NO3 → N2O + 2H2O; 2NaNO2 + 2FeSO4 + 3H2SO4 → Fe2(SO4)3 + 2NaHSO4 + 2H2O + 2NO; 2NO + N2O4 → 2N2O3 (250 K); 4HNO3 + P4O10 → 4HPO3 + 2N2O5.'},
 
 {id:'pa43',t:'p-Block',sub:'Group 15',d:2,src:'New',k:'m',
@@ -271,7 +271,7 @@ e:'I2 + 10HNO3 → 2HIO3 + 10NO2 + 4H2O. Two I atoms go 0 → +5 (10 e^{-} lost)
 {id:'pa46',t:'p-Block',sub:'Group 15',d:2,src:'New',k:'m',
 q:'Which of the following statements about allotropes of phosphorus is/are correct?',
 o:['White phosphorus consists of P4 tetrahedra with a P–P–P angle of 60°, making it reactive','Red phosphorus glows in the dark','Red phosphorus is obtained by heating white phosphorus at about 573 K in an inert atmosphere','White phosphorus is insoluble in CS2'],a:[0,2],
-w:['The 60° angle causes high angle strain, so white P is very reactive.','Only white P glows (chemiluminescence); red P does not.','NCERT: white P heated at 573 K in an inert atmosphere for several days gives red P.','White P is soluble in CS2; red P is insoluble.'],
+w:['The 60° angle causes high angle strain, so white P is very reactive.','Only white P glows (chemiluminescence); red P does not.','White P heated at 573 K in an inert atmosphere for several days gives red P.','White P is soluble in CS2; red P is insoluble.'],
 e:'White P: discrete strained P4, reactive, poisonous, glows, soluble in CS2. Red P: polymeric chains of P4, less reactive, odourless. Black P is the least reactive form.'},
 
 {id:'pa47',t:'p-Block',sub:'Group 15',d:3,src:'New',k:'s',
@@ -297,7 +297,7 @@ e:'X = PH3, Y = NaH2PO2. Electron balance in 4H3PO3 → 3H3PO4 + PH3: 3 × 2 e^{
 {id:'pa50',t:'p-Block',sub:'Group 15',d:2,src:'New',k:'s',
 q:'Pure phosphine is not inflammable, but PH3 prepared from white phosphorus or Ca3P2 often catches fire spontaneously in air. This is due to the presence of',
 o:['P2H4 or P4 vapour as impurity','dissolved O2','traces of NH3','HI formed during preparation'],a:0,
-w:['NCERT: impure PH3 is inflammable owing to P2H4 or P4 vapours.','O2 is the oxidant in air; its presence is not the cause.','NH3 is not formed and is not spontaneously inflammable.','HI is used to purify PH3 (as PH4I), not formed in preparation.'],
+w:['Impure PH3 is inflammable owing to P2H4 or P4 vapours.','O2 is the oxidant in air; its presence is not the cause.','NH3 is not formed and is not spontaneously inflammable.','HI is used to purify PH3 (as PH4I), not formed in preparation.'],
 e:'PH3 is purified by absorbing it in HI to form PH4I, then treating with KOH to release pure PH3. Ca3P2 + 6H2O → 3Ca(OH)2 + 2PH3.'},
 
 {id:'pa51',t:'p-Block',sub:'Group 15',d:2,src:'New',k:'m',

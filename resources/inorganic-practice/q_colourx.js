@@ -31,7 +31,7 @@ e:'Δ_{o} rises with (i) stronger-field ligand (spectrochemical series) and (ii)
 q:'Match the aqua ion with its colour in aqueous solution.\nColumn I: (A) Ti^{3+}  (B) Fe^{3+}  (C) Co^{2+}  (D) Cu^{2+}\nColumn II: (p) pink  (q) blue  (r) yellow  (s) purple',
 o:['A-s, B-r, C-p, D-q','A-p, B-r, C-s, D-q','A-s, B-q, C-p, D-r','A-q, B-r, C-p, D-s'],a:0,
 w:['Ti^{3+} purple, Fe^{3+} yellow, Co^{2+} pink, Cu^{2+} blue: all correct.','Ti^{3+} (d^{1}) is purple, not pink; Co^{2+} is pink, not purple.','Fe^{3+}(aq) is yellow and Cu^{2+}(aq) is blue, not the reverse.','Ti^{3+} is purple and Cu^{2+} blue, not the reverse.'],
-e:'NCERT colours of aqua ions: Ti^{3+} purple, V^{3+} green, Mn^{2+} pink, Fe^{2+} green, Fe^{3+} yellow, Co^{2+} pink, Ni^{2+} green, Cu^{2+} blue.'},
+e:'Standard colours of aqua ions: Ti^{3+} purple, V^{3+} green, Mn^{2+} pink, Fe^{2+} green, Fe^{3+} yellow, Co^{2+} pink, Ni^{2+} green, Cu^{2+} blue.'},
 
 {id:'cx7',t:'Colour',sub:'Ions & complexes',d:2,src:'New',k:'s',
 q:'In crystal field theory, the visible absorption of [Ti(H2O)6]^{3+} corresponds to',
